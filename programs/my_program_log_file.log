@@ -1,0 +1,14 @@
+INFO : 15_program_on_logging.py : 2025-11-20 13:31:00,977 : This is a test INFO message
+DEBUG : 15_program_on_logging.py : 2025-11-20 13:31:00,977 : This is a test DEBUG message
+WARNING : 15_program_on_logging.py : 2025-11-20 13:31:00,977 : This is a test WARNING message
+CRITICAL : 15_program_on_logging.py : 2025-11-20 13:31:00,977 : This is a test CRITICAL message
+ERROR : 15_program_on_logging.py : 2025-11-20 13:31:00,977 : This is a test ERROR message
+INFO : 15_program_on_logging.py : 2025-11-20 13:31:00,977 : Reached try-block
+INFO : 15_program_on_logging.py : 2025-11-20 13:31:00,977 : Opening file for writing..
+INFO : 15_program_on_logging.py : 2025-11-20 13:31:00,979 : Reached except-block
+INFO : 15_program_on_logging.py : 2025-11-20 13:31:00,979 : Here we are handling error occurs while opening file
+ERROR : 15_program_on_logging.py : 2025-11-20 13:31:00,979 : We got error and details are : [Errno 2] No such file or directory: 'D:\\some\\wrong\\file.txt'
+INFO : 15_program_on_logging.py : 2025-11-20 13:31:00,979 : Reached finally-block
+INFO : 15_program_on_logging.py : 2025-11-20 13:31:00,979 : Closing file
+INFO : 15_program_on_logging.py : 2025-11-20 13:31:00,979 : Reached except-block
+ERROR : 15_program_on_logging.py : 2025-11-20 13:31:00,979 : Not able to close file handle because we got error: name 'my_file_handle' is not defined

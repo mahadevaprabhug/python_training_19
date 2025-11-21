@@ -1,0 +1,80 @@
+,IP,DATE,URL,title_tag_text,top_menu_items,all_paragraphs,all_urls,script_tag_parameters,script_tag_values
+0,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Welcome to Python.org,Python,"Notice: While JavaScript is not essential for this website, your interaction with the content will be limited. Please turn JavaScript on for the full experience. ",https://www.python.org/psf/,defer,
+1,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,python training,PSF,"The core of extensible programming is defining functions. Python allows mandatory and optional arguments, keyword arguments, and even arbitrary argument lists. More about defining functions in Python 3",https://docs.python.org,data-domain,python.org
+2,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,Docs,"Lists (known as arrays in other languages) are one of the compound data types that Python understands. Lists can be indexed, sliced and manipulated with other built-in functions. More about lists in Python 3",https://pypi.org/,src,https://analytics.python.org/js/script.outbound-links.js
+3,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,PyPI,"Calculations are simple with Python, and expression syntax is straightforward: the operators +, -, * and / work as expected; parentheses () can be used for grouping. More about simple math functions in Python 3.",https://donate.python.org/,python training,python training
+4,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,Jobs,"Python knows the usual control flow statements that other languages speak — if, for, while and range — with some of its own twists, of course. More control flow tools in Python 3",https://www.linkedin.com/company/python-software-foundation/,python training,python training
+5,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,Community,"Experienced programmers in any other language can pick up Python very quickly, and beginners find the clean syntax and indentation structure easy to learn. Whet your appetite with our Python 3 overview.",https://fosstodon.org/@ThePSF,python training,python training
+6,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,Python is a programming language that lets you work quickly and integrate systems more effectively. Learn More,https://twitter.com/ThePSF,python training,python training
+7,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,python training,python training,"Whether you're new to programming or an experienced developer, it's easy to learn and use Python.",http://brochure.getpython.info/,python training,python training
+8,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,Start with our Beginner’s Guide,https://docs.python.org/3/license.html,python training,python training
+9,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,Python source code and installers are available for download for all versions!,https://wiki.python.org/moin/BeginnersGuide,python training,python training
+10,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,Latest: Python 3.14.0,https://devguide.python.org/,python training,python training
+11,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,"Documentation for Python's standard library, along with tutorials and guides, are available online.",https://docs.python.org/faq/,python training,python training
+12,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,docs.python.org,https://python-docs-translations.github.io/dashboard/,python training,python training
+13,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,python training,python training,Looking for work or have a Python related position that you're trying to hire for? Our relaunched community-run job board is the place to go.,https://peps.python.org,python training,python training
+14,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,jobs.python.org,https://wiki.python.org/moin/PythonBooks,python training,python training
+15,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,More,https://wiki.python.org/moin/,python training,python training
+16,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,More,http://pyfound.blogspot.com/,python training,python training
+17,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,More,http://pycon.blogspot.com/,python training,python training
+18,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,Using Python scripts to analyse SEO and broken links on your site by Marnix de Munck,http://planetpython.org/,python training,python training
+19,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,python training,python training,More,https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event,python training,python training
+20,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,"The mission of the Python Software Foundation is to promote, protect, and advance the Python programming language, and to support and facilitate the growth of a diverse and international community of Python programmers. Learn more ",http://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator,python training,python training
+21,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,"
+Become a Member
+Donate to the PSF
+",https://docs.python.org,python training,python training
+22,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,"
+Copyright ©2001-2025.
+                             Python Software Foundation
+                             Legal Statements
+                             Privacy Notice
+
+",https://blog.python.org,python training,python training
+23,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,https://pyfound.blogspot.com/2025/11/python-is-for-everyone-join-in-psf-year.html,python training,python training
+24,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,https://pyfound.blogspot.com/2025/10/connecting-the-dots.html,python training,python training
+25,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,python training,python training,python training,https://pyfound.blogspot.com/2025/10/slippery-zips-and-sticky-tar-pits-security-and-archives-white-paper.html,python training,python training
+26,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,https://pyfound.blogspot.com/2025/10/open-infrastructure-is-not-free-pypi.html,python training,python training
+27,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,https://pyfound.blogspot.com/2025/10/a-new-psf-board-another-year-of-psf.html,python training,python training
+28,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,http://www.djangoproject.com/,python training,python training
+29,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,http://www.pylonsproject.org/,python training,python training
+30,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,http://bottlepy.org,python training,python training
+31,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,python training,python training,python training,http://tornadoweb.org,python training,python training
+32,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,http://flask.pocoo.org/,python training,python training
+33,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,http://www.web2py.com/,python training,python training
+34,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,http://wiki.python.org/moin/TkInter,python training,python training
+35,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,https://wiki.gnome.org/Projects/PyGObject,python training,python training
+36,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,http://www.riverbankcomputing.co.uk/software/pyqt/intro,python training,python training
+37,123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,python training,python training,python training,https://wiki.qt.io/PySide,python training,python training
+38,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,https://kivy.org/,python training,python training
+39,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,http://www.wxpython.org/,python training,python training
+40,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,https://dearpygui.readthedocs.io/en/latest/,python training,python training
+41,123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,python training,python training,python training,http://www.scipy.org,python training,python training
+42,python training,python training,python training,python training,python training,python training,http://pandas.pydata.org/,python training,python training
+43,python training,python training,python training,python training,python training,python training,http://ipython.org,python training,python training
+44,python training,python training,python training,python training,python training,python training,http://buildbot.net/,python training,python training
+45,python training,python training,python training,python training,python training,python training,http://trac.edgewall.org/,python training,python training
+46,python training,python training,python training,python training,python training,python training,http://roundup.sourceforge.net/,python training,python training
+47,python training,python training,python training,python training,python training,python training,http://www.ansible.com,python training,python training
+48,python training,python training,python training,python training,python training,python training,https://saltproject.io,python training,python training
+49,python training,python training,python training,python training,python training,python training,https://www.openstack.org,python training,python training
+50,python training,python training,python training,python training,python training,python training,https://xon.sh,python training,python training
+51,python training,python training,python training,python training,python training,python training,http://brochure.getpython.info/,python training,python training
+52,python training,python training,python training,python training,python training,python training,https://docs.python.org/3/license.html,python training,python training
+53,python training,python training,python training,python training,python training,python training,https://wiki.python.org/moin/BeginnersGuide,python training,python training
+54,python training,python training,python training,python training,python training,python training,https://devguide.python.org/,python training,python training
+55,python training,python training,python training,python training,python training,python training,https://docs.python.org/faq/,python training,python training
+56,python training,python training,python training,python training,python training,python training,https://python-docs-translations.github.io/dashboard/,python training,python training
+57,python training,python training,python training,python training,python training,python training,https://peps.python.org,python training,python training
+58,python training,python training,python training,python training,python training,python training,https://wiki.python.org/moin/PythonBooks,python training,python training
+59,python training,python training,python training,python training,python training,python training,https://wiki.python.org/moin/,python training,python training
+60,python training,python training,python training,python training,python training,python training,http://pyfound.blogspot.com/,python training,python training
+61,python training,python training,python training,python training,python training,python training,http://pycon.blogspot.com/,python training,python training
+62,python training,python training,python training,python training,python training,python training,http://planetpython.org/,python training,python training
+63,python training,python training,python training,python training,python training,python training,https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event,python training,python training
+64,python training,python training,python training,python training,python training,python training,https://devguide.python.org/,python training,python training
+65,python training,python training,python training,python training,python training,python training,https://github.com/python/cpython/issues,python training,python training
+66,python training,python training,python training,python training,python training,python training,https://mail.python.org/mailman/listinfo/python-dev,python training,python training
+67,python training,python training,python training,python training,python training,python training,https://github.com/python/pythondotorg/issues,python training,python training
+68,python training,python training,python training,python training,python training,python training,https://status.python.org/,python training,python training
+69,python training,python training,python training,python training,python training,python training,https://policies.python.org/python.org/Privacy-Notice/,python training,python training
